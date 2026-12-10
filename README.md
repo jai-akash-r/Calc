@@ -65,7 +65,7 @@ Publish the website in Localhost.
     <button class="key zero" data-num="0">0</button>
     <button class="key" data-num=".">.</button>
   </div>
-  <p class="footer">Designed by <b>Shrishanth S</b></p>
+  <p class="footer">Designed by <b>Jai Akash R S</b></p>
 </main>
 <script src="script.js"></script>
 </body>
